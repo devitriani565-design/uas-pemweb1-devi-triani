@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "judul": "Clean Code: A Handbook of Agile Software Craftsmanship",
+    "penulis": "Robert C. Martin",
+    "kategori": "Teknologi",
+    "tahun": 2008,
+    "rating": 4.9,
+    "cover": "assets/covers/cover-clean-code.png",
+    "sinopsis": "Panduan praktis menulis kode program yang bersih, mudah dibaca, terstruktur, dan mudah dipelihara oleh tim pengembang."
+  },
+  {
+    "id": 2,
+    "judul": "Atomic Habits",
+    "penulis": "James Clear",
+    "kategori": "Pengembangan Diri",
+    "tahun": 2018,
+    "rating": 4.8,
+    "cover": "assets/covers/cover-atomic-habits.png",
+    "sinopsis": "Membahas bagaimana perubahan kebiasaan kecil sebesar 1% setiap hari mampu menghasilkan peningkatan besar dalam jangka panjang."
+  },
+  {
+    "id": 3,
+    "judul": "Laskar Pelangi",
+    "penulis": "Andrea Hirata",
+    "kategori": "Fiksi",
+    "tahun": 2005,
+    "rating": 4.9,
+    "cover": "assets/covers/cover-laskar-pelangi.png",
+    "sinopsis": "Kisah inspiratif sepuluh anak di Belitung yang berjuang menempuh pendidikan di tengah keterbatasan fasilitas sekolah."
+  },
+  {
+    "id": 4,
+    "judul": "The Lean Startup",
+    "penulis": "Eric Ries",
+    "kategori": "Bisnis",
+    "tahun": 2011,
+    "rating": 4.7,
+    "cover": "assets/covers/cover-lean-startup.png",
+    "sinopsis": "Metode membangun produk dan bisnis rintisan secara efisien melalui eksperimen terukur, validasi pelanggan, dan iterasi cepat."
+  },
+  {
+    "id": 5,
+    "judul": "Bumi Manusia",
+    "penulis": "Pramoedya Ananta Toer",
+    "kategori": "Fiksi",
+    "tahun": 1980,
+    "rating": 4.9,
+    "cover": "assets/covers/cover-bumi-manusia.png",
+    "sinopsis": "Novel sejarah yang mengisahkan perjalanan Minke menghadapi ketidakadilan kolonial dan perjuangan martabat manusia."
+  },
+  {
+    "id": 6,
+    "judul": "Eloquent JavaScript",
+    "penulis": "Marijn Haverbeke",
+    "kategori": "Teknologi",
+    "tahun": 2018,
+    "rating": 4.7,
+    "cover": "assets/covers/cover-eloquent-js.png",
+    "sinopsis": "Pengantar mendalam pemrograman modern dengan JavaScript, mulai dari dasar logika, DOM, hingga pemrograman asinkron."
+  }
+]

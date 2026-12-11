@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PustakaKita — Website Informasi dan Ulasan Buku</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#beranda" class="brand">
+                <span class="brand-mark">PK</span>
+                <div>
+                    <span class="brand-title">PustakaKita</span>
+                    <small class="brand-sub">Informasi &amp; Ulasan Buku</small>
+                </div>
+            </a>
+            <nav aria-label="Navigasi Utama">
+                <ul class="nav-list">
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#galeri-suasana">Ruang Baca</a></li>
+                    <li><a href="#katalog-buku">Katalog (AJAX)</a></li>
+                    <li><a href="#form-ulasan">Tulis Ulasan</a></li>
+                    <li><a href="#daftar-ulasan">Daftar Ulasan</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section dengan Foto Suasana Ruang Baca -->
+        <section id="beranda" class="hero-wrapper">
+            <div class="container hero-grid">
+                <article class="hero-content">
+                    <span class="pill-tag">Tema 10 • Katalog &amp; Ulasan Pembaca</span>
+                    <h1>Temukan Buku Terbaik &amp; Bagikan Ulasan Jujurmu</h1>
+                    <p class="hero-lead">
+                        <strong>PustakaKita</strong> membantu pembaca menjelajahi katalog buku pilihan lintas kategori,
+                        mengintip sinopsis ringkas, serta menulis dan mengelola ulasan buku secara langsung di browser.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <strong id="stat-katalog">6+</strong>
+                            <span>Buku Pilihan</span>
+                        </div>
+                        <div class="stat-item">
+                            <strong id="stat-ulasan-hero">2</strong>
+                            <span>Ulasan Aktif</span>
+                        </div>
+                        <div class="stat-item">
+                            <strong>4.8 ★</strong>
+                            <span>Rata-rata Rating</span>
+                        </div>
+                    </div>
+                    <div class="hero-actions">
+                        <button type="button" id="btn-muat-katalog" class="btn btn-gold">Muat Katalog JSON (AJAX)</button>
+                        <button type="button" id="btn-toggle-panduan" class="btn btn-glass">Panduan Singkat</button>
+                    </div>
+                    <div id="box-panduan" class="guide-drawer">
+                        <h3>Cara Menggunakan PustakaKita:</h3>
+                        <ol>
+                            <li>Katalog buku dimuat otomatis melalui <strong>AJAX</strong> dari <code>data/books.json</code> tanpa me-<em>reload</em> halaman.</li>
+                            <li>Pilih kategori atau klik <strong>Sinopsis</strong> pada kartu buku, lalu tekan <strong>Ulas Buku</strong> untuk mengisi formulir otomatis.</li>
+                            <li>Lengkapi formulir ulasan dengan validasi aktif, lalu kelola atau cari ulasan pada tabel di bagian bawah.</li>
+                        </ol>
+                    </div>
+                </article>
+
+                <figure class="hero-photo-card">
+                    <img src="assets/hero-suasana.jpg" alt="Suasana ruang baca hangat dengan rak buku kayu, buku terbuka, dan secangkir kopi">
+                    <figcaption>Sudut baca favorit untuk menelaah buku &amp; menulis ulasan.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Bagian Galeri Suasana & Koleksi -->
+        <section id="galeri-suasana" class="container section-block">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">Nuansa Literasi</span>
+                    <h2>Suasana Baca &amp; Rak Koleksi</h2>
+                </div>
+                <p class="section-subtitle">Dokumentasi visual ruang baca dan koleksi literatur pilihan.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <figure class="gallery-card">
+                    <img src="assets/hero-suasana.jpg" alt="Ruang baca utama dengan pencahayaan alami dan rak buku">
+                    <figcaption>
+                        <strong>Ruang Baca Nyaman</strong>
+                        <span>Area diskusi &amp; membaca santai dengan pencahayaan alami.</span>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-card">
+                    <img src="assets/suasana-baca.jpg" alt="Meja baca dengan buku terbuka dan perangkat digital">
+                    <figcaption>
+                        <strong>Catatan &amp; Resensi</strong>
+                        <span>Catat poin penting dari setiap bab sebelum menulis ulasan.</span>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-card">
+                    <img src="assets/rak-koleksi.jpg" alt="Deretan rak buku tinggi berisi berbagai judul">
+                    <figcaption>
+                        <strong>Rak Lintas Kategori</strong>
+                        <span>Mulai dari teknologi, pengembangan diri, bisnis, hingga fiksi.</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Bagian Katalog Buku dari AJAX JSON -->
+        <section id="katalog-buku" class="container section-block">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">Data Dinamis AJAX</span>
+                    <h2>Katalog Informasi Buku</h2>
+                </div>
+                <div class="filter-box">
+                    <label for="filter-kategori">Kategori:</label>
+                    <select id="filter-kategori">
+                        <option value="Semua">Semua Kategori</option>
+                        <option value="Teknologi">Teknologi</option>
+                        <option value="Fiksi">Fiksi</option>
+                        <option value="Pengembangan Diri">Pengembangan Diri</option>
+                        <option value="Bisnis">Bisnis</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="ajax-status" class="alert-banner" role="status" aria-live="polite"></div>
+            <div id="grid-katalog" class="catalog-grid"></div>
+        </section>
+
+        <!-- Bagian Formulir Ulasan -->
+        <section id="form-ulasan" class="container section-block">
+            <div class="form-shell">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">Kontribusi Pembaca</span>
+                        <h2>Formulir Tulis Ulasan Buku</h2>
+                    </div>
+                    <p class="section-subtitle">Kolom bertanda <span class="req">*</span> wajib diisi dengan benar.</p>
+                </div>
+
+                <div id="form-notifikasi" class="alert-banner" role="alert"></div>
+
+                <form id="ulasanForm" novalidate>
+                    <div class="form-row-2">
+                        <div class="field-group">
+                            <label for="namaPembaca">Nama Lengkap Pembaca <span class="req">*</span></label>
+                            <input type="text" id="namaPembaca" name="namaPembaca" placeholder="Contoh: Devi Triani" required>
+                            <small class="error-text" id="err-nama"></small>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="emailPembaca">Alamat Email <span class="req">*</span></label>
+                            <input type="email" id="emailPembaca" name="emailPembaca" placeholder="nama@email.com" required>
+                            <small class="error-text" id="err-email"></small>
+                        </div>
+                    </div>
+
+                    <div class="form-row-2">
+                        <div class="field-group">
+                            <label for="teleponPembaca">Nomor Telepon / WhatsApp <span class="req">*</span></label>
+                            <input type="tel" id="teleponPembaca" name="teleponPembaca" placeholder="081234567890" required>
+                            <small class="error-text" id="err-telepon"></small>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="judulBuku">Judul Buku <span class="req">*</span></label>
+                            <input type="text" id="judulBuku" name="judulBuku" placeholder="Contoh: Atomic Habits" required>
+                            <small class="error-text" id="err-judul"></small>
+                        </div>
+                    </div>
+
+                    <div class="form-row-2">
+                        <div class="field-group">
+                            <label for="kategoriBuku">Kategori Buku <span class="req">*</span></label>
+                            <select id="kategoriBuku" name="kategoriBuku" required>
+                                <option value="">-- Pilih Kategori --</option>
+                                <option value="Teknologi">Teknologi</option>
+                                <option value="Fiksi">Fiksi</option>
+                                <option value="Pengembangan Diri">Pengembangan Diri</option>
+                                <option value="Bisnis">Bisnis</option>
+                            </select>
+                            <small class="error-text" id="err-kategori"></small>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="ratingBuku">Penilaian (Rating 1 - 5) <span class="req">*</span></label>
+                            <select id="ratingBuku" name="ratingBuku" required>
+                                <option value="">-- Pilih Rating --</option>
+                                <option value="5">5 ★ — Sangat Bagus</option>
+                                <option value="4">4 ★ — Bagus</option>
+                                <option value="3">3 ★ — Cukup</option>
+                                <option value="2">2 ★ — Kurang</option>
+                                <option value="1">1 ★ — Sangat Kurang</option>
+                            </select>
+                            <small class="error-text" id="err-rating"></small>
+                        </div>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="isiUlasan">Isi Ulasan Pembaca <span class="req">*</span> (Minimal 15 karakter)</label>
+                        <textarea id="isiUlasan" name="isiUlasan" rows="4" placeholder="Bagikan kesan, kelebihan buku, dan siapa yang cocok membacanya..." required></textarea>
+                        <div class="field-meta">
+                            <small class="error-text" id="err-ulasan"></small>
+                            <small id="hitung-karakter" class="char-counter">0 karakter</small>
+                        </div>
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="btn btn-primary">Publikasikan Ulasan</button>
+                        <button type="reset" id="btn-reset-form" class="btn btn-soft">Reset Form</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Bagian Daftar & Pengelolaan Data Ulasan -->
+        <section id="daftar-ulasan" class="container section-block">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">Manajemen Data</span>
+                    <h2>Daftar Ulasan Pembaca (<span id="total-ulasan">0</span>)</h2>
+                </div>
+                <div class="search-box">
+                    <input type="text" id="cari-ulasan" placeholder="Cari judul buku atau nama pembaca...">
+                </div>
+            </div>
+
+            <div class="table-card">
+                <div class="table-wrap">
+                    <table id="tabel-ulasan">
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>Judul Buku</th>
+                                <th>Kategori</th>
+                                <th>Pembaca &amp; Kontak</th>
+                                <th>Rating</th>
+                                <th>Ulasan</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody-ulasan"></tbody>
+                    </table>
+                </div>
+                <p id="pesan-kosong" class="empty-msg">Belum ada data ulasan yang sesuai dengan pencarian.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p><strong>PustakaKita</strong> — Website Informasi dan Ulasan Buku (Tema 10)</p>
+            <p>Devi Triani • NIM: 241091700780 • Absen 10 • UAS Pemrograman Web 1</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
