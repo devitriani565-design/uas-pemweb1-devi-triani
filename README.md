@@ -8,7 +8,28 @@
 - **Mata Kuliah:** Pemrograman Web 1 (Semester Ganjil 2026/2027)
 
 ## Deskripsi dan Tujuan Pengembangan
-**PustakaKita** adalah website interaktif untuk menelusuri katalog buku lintas kategori, melihat galeri suasana ruang baca dan sampul buku, membaca sinopsis, serta menulis, mencari, dan mengelola ulasan pembaca.
+**PustakaKita** merupakan website informasi dan ulasan buku yang dibuat untuk memudahkan pengunjung dalam mencari informasi mengenai berbagai koleksi buku. Website ini menyediakan katalog buku dari beberapa kategori, gambar sampul buku, galeri suasana ruang baca, sinopsis, serta fitur untuk menulis dan mengelola ulasan pembaca.
+
+Tujuan pengembangan website ini adalah menyediakan media informasi buku yang mudah digunakan, menarik, dan dapat membantu pengunjung menemukan bacaan sesuai minat mereka.
+
+## Fitur Website
+1. **Beranda:** Menampilkan pengenalan website dan informasi utama.
+2. **Katalog Buku:** Menampilkan koleksi buku berdasarkan kategori.
+3. **Pencarian Buku:** Memudahkan pengunjung mencari buku.
+4. **Detail dan Sinopsis:** Menampilkan informasi serta ringkasan buku.
+5. **Galeri:** Menampilkan gambar suasana ruang baca dan koleksi buku.
+6. **Ulasan Pembaca:** Memungkinkan pengunjung menulis dan mencari ulasan.
+7. **Pengelolaan Ulasan:** Menyediakan fitur untuk mengelola ulasan pembaca.
+
+## Teknologi yang Digunakan
+- **HTML:** Membuat struktur halaman website.
+- **CSS:** Mengatur tampilan dan desain website.
+- **JavaScript:** Membuat interaksi dan fungsi pada halaman.
+- **jQuery:** Mempermudah pengelolaan elemen HTML dan event.
+- **AJAX:** Mengambil data buku dari file JSON tanpa memuat ulang halaman.
+- **JSON:** Menyimpan data koleksi buku.
+- **Visual Studio Code:** Digunakan sebagai editor kode.
+- **Live Server:** Menjalankan website melalui server lokal.
 
 ## Struktur Folder Proyek
 ```text
@@ -35,9 +56,16 @@ uas-pemweb1-devi-triani/
 ```
 
 ## Petunjuk Menjalankan Website
-1. Ekstrak folder proyek dan buka di **Visual Studio Code**.
-2. Jalankan dengan **Live Server** (*Open with Live Server*) agar `$.ajax()` membaca `data/books.json` dengan lancar.
+1. Unduh atau salin repository proyek dari GitHub.
+2. Buka folder proyek menggunakan Visual Studio Code.
+3. Pastikan ekstensi Live Server sudah terpasang.
+4. Klik kanan file `index.html`.
+5. Pilih **Open with Live Server**.
+6. Website akan terbuka melalui browser.
 
-## Tautan Publikasi & Dokumentasi
-- **Tautan GitHub Pages:** *(Isi setelah mengaktifkan GitHub Pages)*
-- **Tautan Video Tutorial:** *(Isi tautan Google Drive / YouTube Unlisted)*
+Live Server digunakan agar proses pengambilan data menggunakan AJAX dari file `data/books.json` dapat berjalan dengan baik.
+
+## Tautan Publikasi dan Dokumentasi
+- **Repository GitHub:** https://github.com/devitriani565-design/uas-pemweb1-devi-triani
+- **Website GitHub Pages:** https://devitriani565-design.github.io/uas-pemweb1-devi-triani/
+- **Video Tutorial:** Akan ditambahkan setelah video selesai dibuat.
