@@ -64,7 +64,8 @@ uas-pemweb1-devi-triani/
 6. Website akan terbuka melalui browser.
 
 Live Server digunakan agar proses pengambilan data menggunakan AJAX dari file `data/books.json` dapat berjalan dengan baik.
-
+4. Daftar Ulasan
+## [Daftar Ulasan](screenshots/ulasan.png)
 ## Tautan Publikasi dan Dokumentasi
 - **Repository GitHub:** https://github.com/devitriani565-design/uas-pemweb1-devi-triani
 - **Website GitHub Pages:** https://devitriani565-design.github.io/uas-pemweb1-devi-triani/
