@@ -73,6 +73,7 @@ Live Server digunakan agar proses pengambilan data menggunakan AJAX dari file `d
 
 ### 2. Katalog Buku
 <img width="1920" height="1080" alt="Screenshot (54)" src="https://github.com/user-attachments/assets/d19d7806-519f-4ee2-b9a7-1c863742ad06" />
+<img width="1920" height="1080" alt="Screenshot (55)" src="https://github.com/user-attachments/assets/dd923e2e-462d-4534-aedf-77270481a99b" />
 
 
 ### 3. Formulir Ulasan
