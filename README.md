@@ -65,7 +65,23 @@ uas-pemweb1-devi-triani/
 
 Live Server digunakan agar proses pengambilan data menggunakan AJAX dari file `data/books.json` dapat berjalan dengan baik.
 4. Daftar Ulasan
-## [Daftar Ulasan](screenshots/ulasan.png)
+## Screenshot Website
+
+### 1. Halaman Beranda
+<img width="1920" height="1080" alt="Screenshot (52)" src="https://github.com/user-attachments/assets/3149c289-a76d-48f6-af78-7177a93d6f21" />
+
+
+### 2. Katalog Buku
+<img width="1920" height="1080" alt="Screenshot (54)" src="https://github.com/user-attachments/assets/d19d7806-519f-4ee2-b9a7-1c863742ad06" />
+
+
+### 3. Formulir Ulasan
+<img width="1920" height="1080" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/c01bc995-c010-45e1-89e9-03ab68121bf1" />
+
+
+### 4. Daftar Ulasan
+<img width="1920" height="1080" alt="Screenshot (57)" src="https://github.com/user-attachments/assets/5ee0d776-7f2f-457a-a0ca-d1dcbe4bdcb4" />
+
 ## Tautan Publikasi dan Dokumentasi
 - **Repository GitHub:** https://github.com/devitriani565-design/uas-pemweb1-devi-triani
 - **Website GitHub Pages:** https://devitriani565-design.github.io/uas-pemweb1-devi-triani/
