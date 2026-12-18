@@ -86,4 +86,4 @@ Live Server digunakan agar proses pengambilan data menggunakan AJAX dari file `d
 ## Tautan Publikasi dan Dokumentasi
 - **Repository GitHub:** https://github.com/devitriani565-design/uas-pemweb1-devi-triani
 - **Website GitHub Pages:** https://devitriani565-design.github.io/uas-pemweb1-devi-triani/
-- **Video Tutorial:** Akan ditambahkan setelah video selesai dibuat.
+- **Video Tutorial:** https://drive.google.com/drive/folders/1ufAEcT94CMbGrrQbcV9R-1AGko7yhfnL
